@@ -129,7 +129,7 @@ The model wasn't hallucinating — it found the contradiction and reported it co
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/Salah-Asfan/Catalog-Gate.git
+git clone https://github.com/salahasfan02/Catalog-Gate.git
 cd Catalog-Gate
 npm install
 
@@ -239,6 +239,6 @@ than OSI open source, so GitHub will not display a standard licence label for it
 
 [![Buy Me A Coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-Support_CatalogGate-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/salahasfan)
 
-Built by [Salah Asfan](https://github.com/Salah-Asfan)
+Built by [Salah Asfan](https://github.com/salahasfan02)
 
 </div>
