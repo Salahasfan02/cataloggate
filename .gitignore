@@ -1,0 +1,20 @@
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.local
+.DS_Store
+
+# Scored runs are reproducible from the feed + a key.
+data/eval/
+
+# data/raw and data/feeds ARE committed on purpose: the demo then runs
+# without network access, and Open Food Facts is unreliable enough that
+# depending on it at demo time is a bad bet.
+
+# Uploaded batches are a user's working data, not part of the project.
+data/feeds/imported.json
+data/feeds/decisions.json
+data/cache/
+data/feeds/category-map.json

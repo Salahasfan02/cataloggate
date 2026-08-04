@@ -1,0 +1,64 @@
+{
+  "id": "target",
+  "name": "Target Plus",
+  "notes": "Merchandising-led: wants richer bullets than the others, and does not accept dietary supplements from marketplace partners at all.",
+  "title": {
+    "minLength": 20,
+    "maxLength": 150,
+    "forbidAllCaps": true,
+    "forbidPromoText": true,
+    "requireBrandInTitle": false
+  },
+  "description": {
+    "minLength": 80,
+    "maxLength": 3000
+  },
+  "bulletPoints": {
+    "min": 4,
+    "max": 8,
+    "maxLength": 250
+  },
+  "images": {
+    "min": 2,
+    "max": 10,
+    "requireHttps": true,
+    "minWidth": 1000
+  },
+  "gtin": {
+    "required": true,
+    "acceptedTypes": [
+      "UPC-A",
+      "EAN-13"
+    ],
+    "validateChecksum": true
+  },
+  "price": {
+    "min": 1.0,
+    "max": 8000,
+    "mustNotExceedMsrp": true
+  },
+  "sku": {
+    "mustBeUnique": true
+  },
+  "requiredAttributes": {
+    "all": [],
+    "apparel": [
+      "color",
+      "size",
+      "material"
+    ],
+    "supplements": [
+      "ingredients",
+      "net_quantity"
+    ]
+  },
+  "requireBrand": true,
+  "restrictedCategories": [
+    "supplements"
+  ],
+  "prohibitedClaims": "strict",
+  "attributeVocabularies": {
+    "color": true,
+    "size": true
+  }
+}

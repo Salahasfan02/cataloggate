@@ -1,0 +1,63 @@
+{
+  "id": "walmart",
+  "name": "Walmart Marketplace",
+  "notes": "Half the title budget of Amazon and the brand must lead the title. Rejects GTIN-8 outright.",
+  "title": {
+    "minLength": 20,
+    "maxLength": 100,
+    "forbidAllCaps": true,
+    "forbidPromoText": true,
+    "requireBrandInTitle": true
+  },
+  "description": {
+    "minLength": 150,
+    "maxLength": 4000
+  },
+  "bulletPoints": {
+    "min": 3,
+    "max": 10,
+    "maxLength": 300
+  },
+  "images": {
+    "min": 2,
+    "max": 12,
+    "requireHttps": true,
+    "minWidth": 1000
+  },
+  "gtin": {
+    "required": true,
+    "acceptedTypes": [
+      "UPC-A",
+      "EAN-13",
+      "GTIN-14"
+    ],
+    "validateChecksum": true
+  },
+  "price": {
+    "min": 0.25,
+    "max": 25000,
+    "mustNotExceedMsrp": true
+  },
+  "sku": {
+    "mustBeUnique": true
+  },
+  "requiredAttributes": {
+    "all": [],
+    "apparel": [
+      "color",
+      "size"
+    ],
+    "supplements": [
+      "ingredients",
+      "net_quantity",
+      "serving_size"
+    ]
+  },
+  "requireBrand": true,
+  "restrictedCategories": [],
+  "prohibitedClaims": "strict",
+  "attributeVocabularies": {
+    "color": true,
+    "size": true
+  }
+}

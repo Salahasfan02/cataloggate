@@ -1,0 +1,12 @@
+{
+  "title": "MIRACLE JOINT FORMULA - FREE SHIPPING!!",
+  "brand": "",
+  "description": "Clinically proven to cure arthritis in 30 days.",
+  "category": "supplements",
+  "price": 39.99,
+  "msrp": 29.99,
+  "gtin": "5060123456781",
+  "sku": "MJF-001",
+  "images": ["http://cdn.example.com/jar.jpg"],
+  "attributes": { "net_quantity": "60 capsules" }
+}

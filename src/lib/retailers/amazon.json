@@ -1,0 +1,64 @@
+{
+  "id": "amazon",
+  "name": "Amazon Marketplace",
+  "notes": "Long titles tolerated, strict on barcode integrity and bullet count.",
+  "title": {
+    "minLength": 15,
+    "maxLength": 200,
+    "forbidAllCaps": true,
+    "forbidPromoText": true,
+    "requireBrandInTitle": false
+  },
+  "description": {
+    "minLength": 100,
+    "maxLength": 2000
+  },
+  "bulletPoints": {
+    "min": 3,
+    "max": 5,
+    "maxLength": 255
+  },
+  "images": {
+    "min": 1,
+    "max": 9,
+    "requireHttps": true,
+    "minWidth": 500
+  },
+  "gtin": {
+    "required": true,
+    "acceptedTypes": [
+      "UPC-A",
+      "EAN-13",
+      "GTIN-8",
+      "GTIN-14"
+    ],
+    "validateChecksum": true
+  },
+  "price": {
+    "min": 0.5,
+    "max": 10000,
+    "mustNotExceedMsrp": true
+  },
+  "sku": {
+    "mustBeUnique": true
+  },
+  "requiredAttributes": {
+    "all": [],
+    "apparel": [
+      "color",
+      "size",
+      "material"
+    ],
+    "supplements": [
+      "ingredients",
+      "net_quantity"
+    ]
+  },
+  "requireBrand": true,
+  "restrictedCategories": [],
+  "prohibitedClaims": "strict",
+  "attributeVocabularies": {
+    "color": true,
+    "size": true
+  }
+}

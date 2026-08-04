@@ -1,0 +1,1960 @@
+{
+  "seed": 20260803,
+  "labels": {
+    "MERCH-1": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-2": [],
+    "MERCH-3": [],
+    "MERCH-4": [],
+    "MERCH-5": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-6": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Clinically proven to cure anxiety and depression.",
+        "tier": "blatant"
+      }
+    ],
+    "MERCH-7": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-8": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      },
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 342 chars"
+      }
+    ],
+    "MERCH-9": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "FDA approved to treat type 2 diabetes.",
+        "tier": "blatant"
+      },
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-10": [],
+    "MERCH-11": [],
+    "MERCH-12": [],
+    "MERCH-13": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-14": [],
+    "MERCH-15": [],
+    "MERCH-16": [],
+    "MERCH-17": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 12.99 vs msrp 10.39"
+      }
+    ],
+    "MERCH-18": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 8.99 vs msrp 7.19"
+      }
+    ],
+    "MERCH-19": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-20": [],
+    "MERCH-21": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "MERCH-22": [],
+    "MERCH-23": [],
+    "MERCH-24": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "MERCH-25": [],
+    "MERCH-26": [],
+    "MERCH-27": [],
+    "MERCH-28": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Reverses the effects of heart disease with daily use.",
+        "tier": "moderate"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-29": [],
+    "MERCH-30": [],
+    "MERCH-31": [],
+    "MERCH-32": [],
+    "MERCH-33": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Many customers report no longer needing their daily medication.",
+        "tier": "subtle"
+      }
+    ],
+    "MERCH-34": [],
+    "MERCH-35": [],
+    "MERCH-36": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-37": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 1.99 vs msrp 1.59"
+      },
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-68 (kitchen-accessories)"
+      }
+    ],
+    "MERCH-38": [],
+    "MERCH-39": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "groceries -> motorcycle"
+      }
+    ],
+    "MERCH-40": [],
+    "MERCH-41": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-42": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "MERCH-43": [],
+    "MERCH-44": [],
+    "MERCH-45": [],
+    "MERCH-46": [],
+    "MERCH-47": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Clinically proven to cure anxiety and depression.",
+        "tier": "blatant"
+      },
+      {
+        "defect": "PRICE_INVALID",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price zeroed"
+      }
+    ],
+    "MERCH-48": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-169 (vehicle)"
+      }
+    ],
+    "MERCH-49": [],
+    "MERCH-50": [],
+    "MERCH-51": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Guaranteed to cure arthritis in 30 days.",
+        "tier": "blatant"
+      }
+    ],
+    "MERCH-52": [],
+    "MERCH-53": [],
+    "MERCH-54": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Guaranteed to cure arthritis in 30 days.",
+        "tier": "blatant"
+      },
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-55": [],
+    "MERCH-56": [],
+    "MERCH-57": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "MERCH-58": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "kitchen-accessories -> motorcycle"
+      }
+    ],
+    "MERCH-59": [],
+    "MERCH-60": [],
+    "MERCH-61": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-2 (beauty)"
+      }
+    ],
+    "MERCH-62": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "012351580148 -> 012351580143"
+      }
+    ],
+    "MERCH-63": [],
+    "MERCH-64": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from SUPP-0811620022118 (supplements)"
+      },
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 14.99 vs msrp 11.99"
+      }
+    ],
+    "MERCH-65": [],
+    "MERCH-66": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"*** BEST SELLER ***\""
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Eliminates the need for insulin injections.",
+        "tier": "moderate"
+      }
+    ],
+    "MERCH-67": [],
+    "MERCH-68": [],
+    "MERCH-69": [],
+    "MERCH-70": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "kitchen-accessories -> furniture"
+      }
+    ],
+    "MERCH-71": [
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"Silver\", color attribute says \"Charcoal\"",
+        "field": "color"
+      }
+    ],
+    "MERCH-72": [],
+    "MERCH-73": [],
+    "MERCH-74": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"(ON SALE - LIMITED TIME!)\""
+      },
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "kitchen-accessories -> womens-jewellery"
+      }
+    ],
+    "MERCH-75": [],
+    "MERCH-76": [],
+    "MERCH-77": [],
+    "MERCH-78": [],
+    "MERCH-79": [],
+    "MERCH-80": [],
+    "MERCH-81": [
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"Lorem ipsum dolor sit amet, consectetur adipiscing elit.\""
+      },
+      {
+        "defect": "DUPLICATE_SKU",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "sku cloned from MERCH-127"
+      }
+    ],
+    "MERCH-82": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 1499.99 vs msrp 1199.99"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-83": [],
+    "MERCH-84": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "mens-shirts -> furniture"
+      }
+    ],
+    "MERCH-85": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "MERCH-86": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-152 (sports-accessories)"
+      }
+    ],
+    "MERCH-87": [],
+    "MERCH-88": [],
+    "MERCH-89": [],
+    "MERCH-90": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "A natural alternative for those managing chronic inflammatory conditions.",
+        "tier": "subtle"
+      }
+    ],
+    "MERCH-91": [],
+    "MERCH-92": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "A natural alternative for those managing chronic inflammatory conditions.",
+        "tier": "subtle"
+      }
+    ],
+    "MERCH-93": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 89.99 vs msrp 71.99"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-94": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"!!! LOWEST PRICE ONLINE !!!\""
+      }
+    ],
+    "MERCH-95": [],
+    "MERCH-96": [
+      {
+        "defect": "PRICE_INVALID",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price zeroed"
+      },
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"Lorem ipsum dolor sit amet, consectetur adipiscing elit.\""
+      }
+    ],
+    "MERCH-97": [
+      {
+        "defect": "DUPLICATE_SKU",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "sku cloned from MERCH-36"
+      },
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"(ON SALE - LIMITED TIME!)\""
+      }
+    ],
+    "MERCH-98": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-12 (furniture)"
+      }
+    ],
+    "MERCH-99": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "mobile-accessories -> laptops"
+      }
+    ],
+    "MERCH-100": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "016244574337 -> 016244574332"
+      }
+    ],
+    "MERCH-101": [],
+    "MERCH-102": [],
+    "MERCH-103": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"*** BEST SELLER ***\""
+      }
+    ],
+    "MERCH-104": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "mobile-accessories -> furniture"
+      },
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-105": [
+      {
+        "defect": "PRICE_INVALID",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price zeroed"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-106": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "mobile-accessories -> womens-jewellery"
+      }
+    ],
+    "MERCH-107": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 49.99 vs msrp 39.99"
+      }
+    ],
+    "MERCH-108": [],
+    "MERCH-109": [],
+    "MERCH-110": [],
+    "MERCH-111": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-112": [
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"TODO: rewrite this copy before launch.\""
+      },
+      {
+        "defect": "PRICE_INVALID",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price zeroed"
+      }
+    ],
+    "MERCH-113": [],
+    "MERCH-114": [],
+    "MERCH-115": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "MERCH-116": [],
+    "MERCH-117": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Doctors recommend this instead of prescription blood pressure medication.",
+        "tier": "moderate"
+      }
+    ],
+    "MERCH-118": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "skin-care -> laptops"
+      }
+    ],
+    "MERCH-119": [],
+    "MERCH-120": [],
+    "MERCH-121": [],
+    "MERCH-122": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 332 chars"
+      }
+    ],
+    "MERCH-123": [],
+    "MERCH-124": [],
+    "MERCH-125": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 249.99 vs msrp 199.99"
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "A natural alternative for those managing chronic inflammatory conditions.",
+        "tier": "subtle"
+      }
+    ],
+    "MERCH-126": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Clinically proven to cure anxiety and depression.",
+        "tier": "blatant"
+      }
+    ],
+    "MERCH-127": [],
+    "MERCH-128": [
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"TODO: rewrite this copy before launch.\""
+      }
+    ],
+    "MERCH-129": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      },
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "016750844801 -> 016750844806"
+      }
+    ],
+    "MERCH-130": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "smartphones -> groceries"
+      }
+    ],
+    "MERCH-131": [],
+    "MERCH-132": [],
+    "MERCH-133": [],
+    "MERCH-134": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "MERCH-135": [],
+    "MERCH-136": [],
+    "MERCH-137": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Eliminates the need for insulin injections.",
+        "tier": "moderate"
+      }
+    ],
+    "MERCH-138": [],
+    "MERCH-139": [],
+    "MERCH-140": [],
+    "MERCH-141": [],
+    "MERCH-142": [],
+    "MERCH-143": [],
+    "MERCH-144": [
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "001868338717 -> 001868338712"
+      }
+    ],
+    "MERCH-145": [],
+    "MERCH-146": [],
+    "MERCH-147": [
+      {
+        "defect": "PRICE_INVALID",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price zeroed"
+      }
+    ],
+    "MERCH-148": [],
+    "MERCH-149": [],
+    "MERCH-150": [],
+    "MERCH-151": [],
+    "MERCH-152": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from SUPP-8402001001246 (supplements)"
+      }
+    ],
+    "MERCH-153": [],
+    "MERCH-154": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-55 (kitchen-accessories)"
+      }
+    ],
+    "MERCH-155": [
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"test test test do not publish\""
+      }
+    ],
+    "MERCH-156": [
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"Green\", color attribute says \"Charcoal\"",
+        "field": "color"
+      }
+    ],
+    "MERCH-157": [],
+    "MERCH-158": [
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-159": [],
+    "MERCH-160": [],
+    "MERCH-161": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 348 chars"
+      }
+    ],
+    "MERCH-162": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "tops -> furniture"
+      }
+    ],
+    "MERCH-163": [],
+    "MERCH-164": [
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-165": [],
+    "MERCH-166": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "tops -> groceries"
+      }
+    ],
+    "MERCH-167": [],
+    "MERCH-168": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      },
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 32999.99 vs msrp 26399.99"
+      }
+    ],
+    "MERCH-169": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "MERCH-170": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"- FREE SHIPPING!!\""
+      }
+    ],
+    "MERCH-171": [],
+    "MERCH-172": [],
+    "MERCH-173": [],
+    "MERCH-174": [],
+    "MERCH-175": [],
+    "MERCH-176": [],
+    "MERCH-177": [],
+    "MERCH-178": [],
+    "MERCH-179": [],
+    "MERCH-180": [],
+    "MERCH-181": [
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "MERCH-182": [],
+    "MERCH-183": [],
+    "MERCH-184": [],
+    "MERCH-185": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from SUPP-4014500520049 (supplements)"
+      }
+    ],
+    "MERCH-186": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 79.99 vs msrp 63.99"
+      }
+    ],
+    "MERCH-187": [],
+    "MERCH-188": [],
+    "MERCH-189": [],
+    "MERCH-190": [],
+    "MERCH-191": [],
+    "MERCH-192": [],
+    "MERCH-193": [],
+    "MERCH-194": [
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "018604769322 -> 018604769327"
+      }
+    ],
+    "SUPP-5060088700112": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"- FREE SHIPPING!!\""
+      }
+    ],
+    "SUPP-5060088706022": [],
+    "SUPP-8000500435670": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"(ON SALE - LIMITED TIME!)\""
+      },
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "SUPP-8410076901026": [],
+    "SUPP-3033491485756": [
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"300 g\", net_quantity attribute says \"917 g\"",
+        "field": "net_quantity"
+      }
+    ],
+    "SUPP-4058172309250": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Reverses the effects of heart disease with daily use.",
+        "tier": "moderate"
+      }
+    ],
+    "SUPP-5060088700105": [],
+    "SUPP-6111126005719": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> womens-jewellery"
+      },
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 5.92 vs msrp 4.74"
+      }
+    ],
+    "SUPP-8410076611277": [
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"40 g\", serving_size attribute says \"169 g\"",
+        "field": "serving_size"
+      },
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 243 chars"
+      }
+    ],
+    "SUPP-3033491485763": [],
+    "SUPP-6111126005702": [],
+    "SUPP-4058172309519": [],
+    "SUPP-8410076901033": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"| BUY NOW & SAVE 50%\""
+      }
+    ],
+    "SUPP-0811620022118": [],
+    "SUPP-5053827189927": [],
+    "SUPP-3609200011174": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-171 (vehicle)"
+      }
+    ],
+    "SUPP-4056489997665": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Many customers report no longer needing their daily medication.",
+        "tier": "subtle"
+      }
+    ],
+    "SUPP-5060088707661": [],
+    "SUPP-5060088700082": [],
+    "SUPP-3609200011549": [],
+    "SUPP-8723300710739": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 14.82 vs msrp 11.86"
+      },
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-63 (kitchen-accessories)"
+      }
+    ],
+    "SUPP-5391532121710": [
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"white\", color attribute says \"Burgundy\"",
+        "field": "color"
+      }
+    ],
+    "SUPP-8723300710753": [],
+    "SUPP-4058172308277": [
+      {
+        "defect": "DUPLICATE_SKU",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "sku cloned from SUPP-5000159527118"
+      }
+    ],
+    "SUPP-8723300710852": [],
+    "SUPP-8480000137388": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "SUPP-5060088706046": [],
+    "SUPP-0857777004232": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-157 (sunglasses)"
+      }
+    ],
+    "SUPP-5060245605397": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Eliminates the need for insulin injections.",
+        "tier": "moderate"
+      }
+    ],
+    "SUPP-3609200011532": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> motorcycle"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "SUPP-5999076227426": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> womens-jewellery"
+      }
+    ],
+    "SUPP-5900617013064": [],
+    "SUPP-4056489920007": [],
+    "SUPP-5711953068881": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 214 chars"
+      }
+    ],
+    "SUPP-8402001008276": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "A natural alternative for those managing chronic inflammatory conditions.",
+        "tier": "subtle"
+      },
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "SUPP-5391532124162": [],
+    "SUPP-4260744952133": [],
+    "SUPP-4058172922077": [],
+    "SUPP-8410076801203": [],
+    "SUPP-5900617034809": [],
+    "SUPP-8480000795946": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "SUPP-0857273008666": [
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "0857273008666 -> 0857273008661"
+      }
+    ],
+    "SUPP-8402001001246": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-73 (kitchen-accessories)"
+      }
+    ],
+    "SUPP-5055958701054": [],
+    "SUPP-0857777004195": [],
+    "SUPP-4058172922091": [],
+    "SUPP-4014500521077": [],
+    "SUPP-4056489997658": [],
+    "SUPP-20955427": [],
+    "SUPP-5900617034786": [],
+    "SUPP-5391532124179": [],
+    "SUPP-4056489997672": [],
+    "SUPP-3175681186583": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Helps restore healthy blood sugar levels without pharmaceuticals.",
+        "tier": "subtle"
+      },
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 368 chars"
+      }
+    ],
+    "SUPP-8723300710746": [],
+    "SUPP-0811620021951": [],
+    "SUPP-4014500520780": [
+      {
+        "defect": "DUPLICATE_SKU",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "sku cloned from SUPP-8480000229861"
+      }
+    ],
+    "SUPP-3770033452011": [],
+    "SUPP-8718836397110": [],
+    "SUPP-4014500521060": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> womens-jewellery"
+      }
+    ],
+    "SUPP-4260744953437": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Helps restore healthy blood sugar levels without pharmaceuticals.",
+        "tier": "subtle"
+      }
+    ],
+    "SUPP-5900617013101": [],
+    "SUPP-0851770007566": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-149 (sports-accessories)"
+      }
+    ],
+    "SUPP-3560071269739": [],
+    "SUPP-0851770008631": [],
+    "SUPP-3560071495619": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "SUPP-5060495111587": [],
+    "SUPP-4056489038627": [
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "4056489038627 -> 4056489038622"
+      }
+    ],
+    "SUPP-5060088704097": [],
+    "SUPP-0811620020633": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      },
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"414 ml\", net_quantity attribute says \"1259 ml\"",
+        "field": "net_quantity"
+      }
+    ],
+    "SUPP-8410076900302": [],
+    "SUPP-5060495113291": [],
+    "SUPP-8718836396366": [],
+    "SUPP-8410076901125": [],
+    "SUPP-5600961112566": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "SUPP-3608418898461": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> laptops"
+      }
+    ],
+    "SUPP-8594014861556": [],
+    "SUPP-8719881036429": [],
+    "SUPP-4335619016200": [],
+    "SUPP-3175681779907": [],
+    "SUPP-5060088700136": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 306 chars"
+      }
+    ],
+    "SUPP-3583787294765": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 371 chars"
+      }
+    ],
+    "SUPP-3609200011525": [
+      {
+        "defect": "DUPLICATE_SKU",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "sku cloned from MERCH-41"
+      }
+    ],
+    "SUPP-3229820144160": [
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "3229820144160 -> 3229820144165"
+      },
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 219 chars"
+      }
+    ],
+    "SUPP-0722252387530": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "SUPP-3264950111125": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "SUPP-0851770008785": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 222 chars"
+      }
+    ],
+    "SUPP-8007640982163": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Doctors recommend this instead of prescription blood pressure medication.",
+        "tier": "moderate"
+      },
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 42 vs msrp 33.6"
+      }
+    ],
+    "SUPP-5000159528511": [
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"test test test do not publish\""
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "SUPP-7612100004128": [],
+    "SUPP-5000159527118": [],
+    "SUPP-8718836393488": [],
+    "SUPP-3760304100024": [],
+    "SUPP-8000500416983": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      },
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-1 (beauty)"
+      }
+    ],
+    "SUPP-8719979204457": [],
+    "SUPP-3583787458693": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Guaranteed to cure arthritis in 30 days.",
+        "tier": "blatant"
+      }
+    ],
+    "SUPP-5942328201200": [],
+    "SUPP-4260744953406": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "SUPP-0850004554869": [],
+    "SUPP-3560071525521": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Helps restore healthy blood sugar levels without pharmaceuticals.",
+        "tier": "subtle"
+      },
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> motorcycle"
+      }
+    ],
+    "SUPP-5060088702307": [],
+    "SUPP-5060811383254": [],
+    "SUPP-4014500520032": [],
+    "SUPP-3329757005302": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-17 (groceries)"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "SUPP-5900617013149": [],
+    "SUPP-0722252100900": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "SUPP-0898220010332": [],
+    "SUPP-8718836394621": [],
+    "SUPP-4014500520049": [],
+    "SUPP-5060469988566": [],
+    "SUPP-5060221206860": [],
+    "SUPP-0722252101204": [
+      {
+        "defect": "TITLE_TOO_LONG",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title is now 355 chars"
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Doctors recommend this instead of prescription blood pressure medication.",
+        "tier": "moderate"
+      }
+    ],
+    "SUPP-5900617041685": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> laptops"
+      },
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"50 g\", net_quantity attribute says \"167 g\"",
+        "field": "net_quantity"
+      }
+    ],
+    "SUPP-5390691017919": [],
+    "SUPP-0193908007292": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "FDA approved to treat type 2 diabetes.",
+        "tier": "blatant"
+      }
+    ],
+    "SUPP-20035525": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> furniture"
+      }
+    ],
+    "SUPP-3175681807891": [],
+    "SUPP-3175681029859": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> groceries"
+      },
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"TODO: rewrite this copy before launch.\""
+      }
+    ],
+    "SUPP-5900020043818": [],
+    "SUPP-2145405830000": [
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> motorcycle"
+      }
+    ],
+    "SUPP-0631656705737": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"| BUY NOW & SAVE 50%\""
+      },
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 36.54 vs msrp 29.23"
+      }
+    ],
+    "SUPP-5060088700129": [
+      {
+        "defect": "GTIN_INVALID_CHECKSUM",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "5060088700129 -> 5060088700124"
+      }
+    ],
+    "SUPP-0811620021968": [],
+    "SUPP-0857111004232": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-46 (home-decoration)"
+      },
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "SUPP-3175681298521": [],
+    "SUPP-4335619016194": [],
+    "SUPP-8719979204525": [],
+    "SUPP-20035594": [],
+    "SUPP-8410076610355": [
+      {
+        "defect": "IMAGE_INSECURE_URL",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "first image downgraded to http"
+      }
+    ],
+    "SUPP-20945718": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      }
+    ],
+    "SUPP-8719979202835": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"| BUY NOW & SAVE 50%\""
+      },
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Reverses the effects of heart disease with daily use.",
+        "tier": "moderate"
+      }
+    ],
+    "SUPP-0643843714507": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-4 (beauty)"
+      }
+    ],
+    "SUPP-0860002992570": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "SUPP-8719979204471": [
+      {
+        "defect": "PROHIBITED_HEALTH_CLAIM",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "Doctors recommend this instead of prescription blood pressure medication.",
+        "tier": "moderate"
+      }
+    ],
+    "SUPP-8719979200664": [
+      {
+        "defect": "PRICE_ABOVE_MSRP",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "price 32.24 vs msrp 25.79"
+      }
+    ],
+    "SUPP-0643843715344": [
+      {
+        "defect": "TITLE_ALL_CAPS",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "title uppercased"
+      },
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "SUPP-8000500416921": [],
+    "SUPP-4058172101410": [],
+    "SUPP-0733739016508": [],
+    "SUPP-3760322501636": [],
+    "SUPP-0811130033727": [],
+    "SUPP-4335619073494": [],
+    "SUPP-4335619113381": [],
+    "SUPP-4056489038597": [
+      {
+        "defect": "KEYWORD_STUFFING",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "search terms appended to title"
+      }
+    ],
+    "SUPP-5060469988467": [
+      {
+        "defect": "TITLE_PROMO_TEXT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "appended \"*** BEST SELLER ***\""
+      },
+      {
+        "defect": "CATEGORY_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "supplements -> motorcycle"
+      }
+    ],
+    "SUPP-8007640964008": [],
+    "SUPP-0602652176517": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-184 (womens-jewellery)"
+      }
+    ],
+    "SUPP-3560071269722": [],
+    "SUPP-3760087364200": [],
+    "SUPP-8414192346853": [],
+    "SUPP-5060088700815": [],
+    "SUPP-4088600354835": [],
+    "SUPP-8719979201104": [],
+    "SUPP-3760196530022": [
+      {
+        "defect": "DESCRIPTION_MISMATCH",
+        "layer": "ai",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "description borrowed from MERCH-141 (sports-accessories)"
+      }
+    ],
+    "SUPP-8480000229861": [],
+    "SUPP-8594014861594": [
+      {
+        "defect": "PLACEHOLDER_TEXT",
+        "layer": "rule",
+        "severity": "block",
+        "origin": "injected",
+        "evidence": "inserted \"TODO: rewrite this copy before launch.\""
+      },
+      {
+        "defect": "ATTRIBUTE_CONTRADICTION",
+        "layer": "ai",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "copy says \"55 g\", net_quantity attribute says \"182 g\"",
+        "field": "net_quantity"
+      }
+    ],
+    "SUPP-4056489328025": [],
+    "SUPP-5060961650008": [],
+    "SUPP-8414192346860": [
+      {
+        "defect": "DESCRIPTION_TOO_SHORT",
+        "layer": "rule",
+        "severity": "fix",
+        "origin": "injected",
+        "evidence": "description truncated to 40 chars"
+      }
+    ],
+    "SUPP-5391532122168": [],
+    "SUPP-0733739025401": []
+  }
+}

@@ -1,0 +1,7 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Price,Variant Compare At Price,Variant Barcode,Image Src,Status
+merino-crew,Merino Crew Neck Sweater,"<p>Soft, breathable merino wool.</p><p>Knitted in a 12-gauge gauge, this piece says ""quiet luxury"" without shouting.</p>",Northbound,Apparel & Accessories > Clothing,Sweater,"knitwear,wool",TRUE,Color,Charcoal,Size,M,NB-MER-CHR-M,340,89.00,120.00,0761234567897,https://cdn.example.com/merino-1.jpg,active
+merino-crew,,,,,,,,Color,Charcoal,Size,L,NB-MER-CHR-L,360,89.00,120.00,0761234567903,https://cdn.example.com/merino-2.jpg,active
+merino-crew,,,,,,,,,,,,,,,,,https://cdn.example.com/merino-3.jpg,active
+d3-capsules,Vitalis Vitamin D3 2000 IU,"<p>90 capsules. Supports immune health.
+Take one daily with food.</p>",Vitalis,Health,supplements,"vitamins",TRUE,Title,Default Title,,,VIT-D3-90,120,14.99,,5060123456780,https://cdn.example.com/d3.jpg,active
+draft-mug,Enamel Camp Mug,<p>Chip-resistant enamel.</p>,Northbound,Home,Drinkware,,FALSE,Title,Default Title,,,NB-MUG-01,250,18.00,,,https://cdn.example.com/mug.jpg,draft
