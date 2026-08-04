@@ -11,6 +11,7 @@
 [![Tests](https://img.shields.io/badge/tests-36_passing-3fb950)](#-tests)
 [![Local LLM](https://img.shields.io/badge/LLM-Ollama_or_Claude-a371f7)](#-the-review-layer-is-measured-not-trusted)
 [![No API key needed](https://img.shields.io/badge/API_key-not_required-00c07f)](#-quick-start)
+[![License: Noncommercial](https://img.shields.io/badge/License-Noncommercial-green.svg)](LICENSE)
 
 ![CatalogGate review queue](docs/screenshots/queue.png)
 
@@ -212,6 +213,17 @@ The engineering is real, but it is a single-operator tool on one machine. Being 
 - **The review layer costs money or time per product** — about 5s each locally.
 
 All of that is cheap to state and expensive to build. What exists is the part usually hand-waved: a rules engine with real retailer differences, a measured review layer, and an honest account of what has actually been checked.
+
+---
+
+## 📄 License
+
+[PolyForm Noncommercial 1.0.0](LICENSE) — free for **any noncommercial purpose**:
+personal projects, research, study, teaching, hobby work, and evaluation. Fork it,
+change it, share it.
+
+Commercial use requires a separate licence. Note this is source-available rather
+than OSI open source, so GitHub will not display a standard licence label for it.
 
 ---
 
