@@ -13,6 +13,12 @@
 [![No API key needed](https://img.shields.io/badge/API_key-not_required-00c07f)](#-quick-start)
 [![License: Noncommercial](https://img.shields.io/badge/License-Noncommercial-green.svg)](LICENSE)
 
+**⭐ If this looks useful, star the repo — it genuinely helps.**
+
+[![Buy Me A Coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-Support_CatalogGate-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/salahasfan)
+
+<br/>
+
 ![CatalogGate review queue](docs/screenshots/queue.png)
 
 </div>
@@ -230,6 +236,8 @@ than OSI open source, so GitHub will not display a standard licence label for it
 <div align="center">
 
 **⭐ If this is useful, star the repo.**
+
+[![Buy Me A Coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-Support_CatalogGate-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/salahasfan)
 
 Built by [Salah Asfan](https://github.com/Salahasfan02)
 
