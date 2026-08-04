@@ -129,8 +129,8 @@ The model wasn't hallucinating — it found the contradiction and reported it co
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/Salahasfan02/cataloggate.git
-cd cataloggate
+git clone https://github.com/Salah-Asfan/Catalog-Gate.git
+cd Catalog-Gate
 npm install
 
 npm run data:build      # normalize the bundled catalogues + inject labelled defects
@@ -239,6 +239,6 @@ than OSI open source, so GitHub will not display a standard licence label for it
 
 [![Buy Me A Coffee](https://img.shields.io/badge/☕_Buy_me_a_coffee-Support_CatalogGate-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/salahasfan)
 
-Built by [Salah Asfan](https://github.com/Salahasfan02)
+Built by [Salah Asfan](https://github.com/Salah-Asfan)
 
 </div>
